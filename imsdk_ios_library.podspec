@@ -8,7 +8,7 @@ Pod::Spec.new do |s|
 
   s.homepage         = 'https://github.com/crproject007/imsdk_ios_library.git'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
-  s.author           = { 'CRIMSDKCore' => 'https://github.com/crproject007/imsdk_ios_library.git' }
+  s.author           = { 'crproject007' => 'https://github.com/crproject007/imsdk_ios_library.git' }
   s.source           = { :git => 'https://github.com/crproject007/imsdk_ios_library.git', :tag => s.version.to_s }
 
   s.ios.deployment_target = '11.0'
